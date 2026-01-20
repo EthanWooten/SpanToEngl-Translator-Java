@@ -1,0 +1,10 @@
+UML Diagram for Acronym Class
+
+
+Acronyms
+------------------------
+- acronymTable : Map
+------------------------
++ putEntry(String entry) : void
++ convert(String sent) : String
++ toString() : String
